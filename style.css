@@ -8,3 +8,4 @@ main.content{max-width:1040px}main.content>div{max-width:800px}.people{padding-l
 .contributor-list a{font-size:13px}
 @media(max-width:680px){.contributor-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:380px){.contributor-list{grid-template-columns:1fr}}
+.footer-credit{font-size:13px}
