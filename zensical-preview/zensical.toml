@@ -8,11 +8,12 @@ copyright = "Website developed and maintained by Zongtai Shen."
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/mathjax.js", "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"]
 nav = [
   { "Home" = "index.md" },
-  { "Getting Started" = ["start/index.md", { "Installation" = "start/installation.md" }, { "Construction aggregates" = "start/aggregates.md" }, { "Global wood cycle" = "start/wood.md" }, { "Aluminium" = "start/aluminium.md" }] },
+  { "Getting Started" = ["start/index.md", { "Installation" = "start/installation.md" }, { "First BaMFA model" = "start/first-model.md" }, { "Construction aggregates" = "start/aggregates.md" }, { "Global wood cycle" = "start/wood.md" }, { "Aluminium" = "start/aluminium.md" }] },
   { "Software" = ["software/index.md", { "Individual prior uncertainty" = "software/individual-priors.md" }] },
-  { "Documentation" = "user-guide.md" },
+  { "Documentation" = [{ "User guide" = "user-guide.md" }, { "Citing and licences" = "citing.md" }] },
   { "Publications" = "publications.md" },
   { "Community" = ["community/index.md", { "Learning materials" = "community/learning.md" }, { "Contributing" = "community/contributing.md" }] },
   { "About" = "about.md" },
@@ -30,3 +31,6 @@ accent = "custom"
 
 [project.theme.icon]
 repo = "fontawesome/brands/github"
+
+[project.markdown_extensions]
+pymdownx.arithmatex.generic = true
