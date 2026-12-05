@@ -1,0 +1,19 @@
+/* Colours inspired by Imperial's published design palette. */
+:root > * {
+  --md-primary-fg-color: #002147;
+  --md-primary-fg-color--light: #003E74;
+  --md-primary-fg-color--dark: #001830;
+  --md-primary-bg-color: #FFFFFF;
+  --md-primary-bg-color--light: #D4EFFC;
+  --md-accent-fg-color: #006EAF;
+  --md-typeset-a-color: #003E74;
+}
+.md-header, .md-tabs {
+  background-color: #002147;
+  color: #FFFFFF;
+}
+.md-tabs__link { opacity: .85; }
+.md-tabs__link--active, .md-tabs__link:hover, .md-tabs__link:focus-visible {
+  opacity: 1;
+}
+.md-typeset h1 { color: #002147; }
