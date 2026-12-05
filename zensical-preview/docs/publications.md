@@ -15,3 +15,5 @@ Yayla, A., Mason, A. R., Wang, J., van Ewijk, S., & Myers, R. J. (2025). Global 
 <span id="cement"></span>
 
 Mason, A. R., Bide, T., Myers, R. J., & Stegemann, J. A. (2026). Bayesian material flow analysis and life cycle assessment reveal decarbonisation and land use trade-off in England’s cement and concrete sector. *Journal of Cleaner Production, 574*, Article 149045. [https://doi.org/10.1016/j.jclepro.2026.149045](https://doi.org/10.1016/j.jclepro.2026.149045)
+
+See [Citing and licences](citing.md) for software and dataset citation guidance.

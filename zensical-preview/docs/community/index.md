@@ -1,16 +1,25 @@
 # Community
 
-## Questions and software issues
+## Ask questions
 
-Use the Issues page of the relevant repository to report errors or suggest changes to its code.
+[GitHub Discussions](https://github.com/orgs/BaMFAHub/discussions) is open for questions about BaMFA, modelling choices and new applications.
 
-- [Construction aggregates](https://github.com/BaMFAHub/BaMFA-Construction-Aggregates/issues)
-- [Global wood cycle](https://github.com/BaMFAHub/BaMFA-Wood-Cycle/issues)
-- [Aluminium](https://github.com/BaMFAHub/BaMFA-Aluminium/issues)
-- [Individual prior uncertainty](https://github.com/BaMFAHub/BaMFA-Individual-Priors/issues)
+Section 4.3 of the [BaMFA user guide](../user-guide.md) covers common errors, diagnostics and support.
 
-For general questions about BaMFA or research collaboration, see [Contact and contributions](../about.md#contact-and-contributions).
+## Report software issues
+
+Software issues can be reported in the relevant repository.
+
+| Implementation | Issues |
+| --- | --- |
+| Aluminium | [Report an issue](https://github.com/BaMFAHub/BaMFA-Aluminium/issues) |
+| Construction aggregates | [Report an issue](https://github.com/BaMFAHub/BaMFA-Construction-Aggregates/issues) |
+| Global wood cycle | [Report an issue](https://github.com/BaMFAHub/BaMFA-Wood-Cycle/issues) |
+| Individual prior uncertainty | [Report an issue](https://github.com/BaMFAHub/BaMFA-Individual-Priors/issues) |
+| Website and tutorial | [Report an issue](https://github.com/BaMFAHub/bamfahub.github.io/issues) |
 
 ## Resources and contributions
 
-[Learning materials](learning.md) brings together available notebooks and references. See [Contributing](contributing.md) for how to share examples and proposed changes.
+Explore [Learning materials](learning.md) or share a new application through [Contributing](contributing.md).
+
+For research collaboration and platform enquiries, see [Contact and contributions](../about.md#contact-and-contributions).

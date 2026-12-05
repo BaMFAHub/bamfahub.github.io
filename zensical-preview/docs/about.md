@@ -2,7 +2,7 @@
 
 ## Bayesian material flow analysis
 
-Bayesian material flow analysis (BaMFA) uses Bayesian inference to estimate material flows in systems with incomplete and uncertain data. The method combines observations, prior information, and material balance conditions to obtain posterior estimates of material flows and their uncertainty.
+Bayesian material flow analysis (BaMFA) estimates flows and changes in stock using prior distributions, observed data and mass balance conditions. The [methodology of Wang et al. (2024)](https://doi.org/10.1111/jiec.13550) accommodates multiple levels of disaggregation through a framework of child and parent processes.
 
 ## BaMFAHub
 
@@ -10,16 +10,16 @@ BaMFAHub provides software, documentation, and publications for BaMFA. The platf
 
 ## Contributors
 
-Imperial College London
-
-| Name | Contact |
-| --- | --- |
-| Rupert J. Myers | [Email](mailto:r.myers@imperial.ac.uk) |
-| Junyang Wang | [Email](mailto:junyang.wang21@imperial.ac.uk) |
-| Adam R. Mason | [Email](mailto:a.mason19@imperial.ac.uk) |
-| Alperen Yayla | [Email](mailto:a.yayla22@imperial.ac.uk) |
-| Zongtai Shen | [Email](mailto:zongtai.shen22@imperial.ac.uk) |
-| Maia L. E. Watson-Hearne | [Email](mailto:m.watson-hearne25@imperial.ac.uk) |
+<div class="contributors-wrap">
+<div class="contributors-grid">
+  <div class="contributor"><div class="contributor-name">Rupert J. Myers</div><a href="mailto:r.myers@imperial.ac.uk" aria-label="Email Rupert J. Myers">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Junyang Wang</div><a href="mailto:junyang.wang21@imperial.ac.uk" aria-label="Email Junyang Wang">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Adam R. Mason</div><a href="mailto:a.mason19@imperial.ac.uk" aria-label="Email Adam R. Mason">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Alperen Yayla</div><a href="mailto:a.yayla22@imperial.ac.uk" aria-label="Email Alperen Yayla">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Zongtai Shen</div><a href="mailto:zongtai.shen22@imperial.ac.uk" aria-label="Email Zongtai Shen">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Maia L. E. Watson-Hearne</div><a href="mailto:m.watson-hearne25@imperial.ac.uk" aria-label="Email Maia L. E. Watson-Hearne">Email</a></div>
+</div>
+</div>
 
 <span id="contact"></span>
 
