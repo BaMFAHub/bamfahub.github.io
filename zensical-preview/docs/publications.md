@@ -2,7 +2,7 @@
 
 <span id="aluminium"></span>
 
-Wang, J., Ray, K., Brito-Parada, P., Plancherel, Y., Bide, T., Mankelow, J., Morley, J., Stegemann, J. A., & Myers, R. (2024). Bayesian material flow analysis for systems with multiple levels of disaggregation and high dimensional data. *Journal of Industrial Ecology, 28*(6), 1409–1421. [https://doi.org/10.1111/jiec.13550](https://doi.org/10.1111/jiec.13550)
+Wang, J., Ray, K., Brito-Parada, P., Plancherel, Y., Bide, T., Mankelow, J., Morley, J., Stegemann, J. A., & Myers, R. J. (2024). Bayesian material flow analysis for systems with multiple levels of disaggregation and high dimensional data. *Journal of Industrial Ecology, 28*(6), 1409–1421. [https://doi.org/10.1111/jiec.13550](https://doi.org/10.1111/jiec.13550)
 
 <span id="aggregates"></span>
 
