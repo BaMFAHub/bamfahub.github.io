@@ -30,6 +30,6 @@ The teaching notebook follows the notation and likelihood structure of Wang et a
 
 Equations use LaTeX with MathJax. Number scientific figures, tables, and equations within worked examples; resource and navigation tables remain unnumbered. References to equation numbers in Wang et al. (2024) identify that paper explicitly. MathJax 3.2.2 is loaded from jsDelivr when a browser opens the site.
 
-Use “to” for section ranges in prose and an en dash for page ranges in references or compact section indexes. Avoid em dashes as sentence separators. Preserve mathematical minus signs, identifiers, and official publication titles.
+Use “to” for section ranges in prose and a hyphen for compact section indexes, and an en dash for page ranges in references. Avoid em dashes as sentence separators. Preserve mathematical minus signs, identifiers, and official publication titles.
 
 Use the Oxford comma in lists of three or more items. Repository names use roman type. Preserve published article titles.

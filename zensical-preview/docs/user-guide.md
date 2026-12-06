@@ -11,11 +11,11 @@ The guide is organised around the tasks involved in a BaMFA application.
 | I want to… | User guide section |
 | --- | --- |
 | Set up the Python environment | Section 2: Setting up the Python environment |
-| Understand the process hierarchy and model structure | Sections 3.1–3.3: Preprocessing, priors, and the Bayesian model |
+| Understand the process hierarchy and model structure | Sections 3.1-3.3: Preprocessing, priors, and the Bayesian model |
 | Prepare observations, priors, and ratio data | Section 3.4: Data input |
 | Specify individual prior or ratio uncertainty | Section 3.4.6: Individual prior and ratio uncertainty inputs |
-| Run the model and assess the results | Sections 3.5–3.6: Running the BaMFA model and outputs |
-| Apply BaMFA to a new material system | Sections 4.1–4.2: Defining the case study, configuring and running the model |
+| Run the model and assess the results | Sections 3.5-3.6: Running the BaMFA model and outputs |
+| Apply BaMFA to a new material system | Sections 4.1-4.2: Defining the case study, configuring and running the model |
 | Resolve an error or seek support | Section 4.3: Common errors, diagnostics, and support |
 
 ## Resources on BaMFAHub
