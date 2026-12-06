@@ -14,6 +14,6 @@ Clone or download the repository and obtain the input datasets from Zenodo. The 
 
 For the global analysis, open [run-wood-model-global.ipynb](https://github.com/BaMFAHub/BaMFA-Wood-Cycle/blob/main/BaMFA/global/run-wood-model-global.ipynb). For the regional analysis, open [run-wood-model-regions.ipynb](https://github.com/BaMFAHub/BaMFA-Wood-Cycle/blob/main/BaMFA/regions/run-wood-model-regions.ipynb).
 
-Follow the notebook cells for preprocessing, prior construction, sampling and output preparation. The original implementation includes posterior predictive checks and Sankey export procedures.
+Follow the notebook cells for preprocessing, prior construction, sampling, and output preparation. The original implementation includes posterior predictive checks and Sankey export procedures.
 
-The [BaMFA user guide](../user-guide.md) uses the global wood cycle as its principal worked example. Section 3.4 describes the Excel input structure, including the optional macro workflow in Section 3.4.7. Sections 3.5 to 3.6 cover model execution, diagnostics and outputs.
+The [BaMFA user guide](../user-guide.md) uses the global wood cycle as its principal worked example. Section 3.4 describes the Excel input structure, including the optional macro workflow in Section 3.4.7. Sections 3.5 to 3.6 cover model execution, diagnostics, and outputs.

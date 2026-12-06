@@ -1,12 +1,12 @@
 # First BaMFA model
 
-A small material system illustrates the physical model, Bayesian inference and posterior predictive checks of [Wang et al. (2024)](https://doi.org/10.1111/jiec.13550). All quantities are synthetic and expressed in tonnes over one year.
+A small material system illustrates the physical model, Bayesian inference, and posterior predictive checks of [Wang et al. (2024)](https://doi.org/10.1111/jiec.13550). All quantities are synthetic and expressed in tonnes over one year.
 
 [Download the Jupyter notebook](../assets/tutorials/first-model.ipynb) · [Python requirements](../assets/tutorials/first-model-requirements.txt)
 
 ## Physical model
 
-The four child processes are Source ($P_0$), Processing ($P_1$), Product ($P_2$) and Residue ($P_3$). Three flows connect these processes. The change in stock and mass balance condition are assigned to Processing. The other processes represent the boundaries of the modelled operation.
+The four child processes are Source ($P_0$), Processing ($P_1$), Product ($P_2$), and Residue ($P_3$). Three flows connect these processes. The change in stock and mass balance condition are assigned to Processing. The other processes represent the boundaries of the modelled operation.
 
 Conservation of mass at process $P_i$ is expressed in Equation (1) of this example, which corresponds to Equation (1) of Wang et al. (2024):
 
@@ -105,4 +105,4 @@ An additional change in stock observation of 5 t with noise standard deviation 3
 
 The notebook uses PyMC and NUTS in a separate Python 3.11 environment. Follow the [installation instructions](installation.md#first-model) to download the files, prepare the environment and open the notebook in JupyterLab.
 
-The notebook includes posterior summaries, trace plots and posterior predictive checks. For the full child and parent process framework and ratio data, see [Wang et al. (2024)](https://doi.org/10.1111/jiec.13550), Sections 2.1 to 2.5 and Supporting Information S1, and the [published case studies](index.md#work-with-a-published-implementation). For the operational workflow, including input tables and diagnostics, see Sections 3.4 to 3.5 of the [BaMFA user guide](../user-guide.md).
+The notebook includes posterior summaries, trace plots, and posterior predictive checks. For the full child and parent process framework and ratio data, see [Wang et al. (2024)](https://doi.org/10.1111/jiec.13550), Sections 2.1 to 2.5 and Supporting Information S1, and the [published case studies](index.md#work-with-a-published-implementation). For the operational workflow, including input tables and diagnostics, see Sections 3.4 to 3.5 of the [BaMFA user guide](../user-guide.md).

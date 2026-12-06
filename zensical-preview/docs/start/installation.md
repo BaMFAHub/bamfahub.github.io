@@ -34,7 +34,7 @@ The versions below describe the original research environments and the separate 
 | Individual priors: aluminium | 3.9 | PyMC3 3.11.5 |
 | Individual priors: global wood | 3.11 | PyMC 5.6.1 |
 
-Use the repository instructions for [aluminium](aluminium.md), [construction aggregates](aggregates.md) or [global wood](wood.md). The construction aggregate repository provides its original Conda environment file. The individual prior repository provides separate Conda environments for its two examples. The original aluminium and wood repositories do not provide a complete pinned environment file.
+Use the repository instructions for [aluminium](aluminium.md), [construction aggregates](aggregates.md), or [global wood](wood.md). The construction aggregate repository provides its original Conda environment file. The individual prior repository provides separate Conda environments for its two examples. The original aluminium and wood repositories do not provide a complete pinned environment file.
 
 For the detailed environment setup in Anaconda Navigator, see Section 2 of the [BaMFA user guide](../user-guide.md).
 
