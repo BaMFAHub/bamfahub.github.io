@@ -4,7 +4,7 @@ New to BaMFA? Start with a small example before working with the published resea
 
 ## Run your first model
 
-The [First BaMFA model](first-model.md) starts with two synthetic flow observations of 100 t and 75 t. It estimates the unobserved residue flow and change in stock alongside the observed flows. Compare marginal posterior distributions with the priors, examine posterior predictive checks and see how an additional observation affects the 95% HDI of the residue flow. No external dataset is required.
+The [First BaMFA model](first-model.md) starts with two synthetic flow observations of 100 t and 75 t. It estimates the unobserved residue flow and change in stock alongside the observed flows. Compare marginal posterior distributions with the priors, examine posterior predictive checks, and see how an additional observation affects the 95% HDI of the residue flow. No external dataset is required.
 
 Download the notebook and its requirements from the tutorial, set up a Python 3.11 environment, and open it in JupyterLab. The tutorial explains the model and shows the reference results, so you can also read it without installing Python.
 
@@ -24,6 +24,6 @@ The published notebooks use different PyMC and PyMC3 environments. Keep them sep
 
 ## Adapt a model to your material system
 
-The [BaMFA user guide](../user-guide.md) provides a practical workflow for applying BaMFA to a new material system. Section 4 covers system definition, data preparation, model configuration, execution and diagnostics. Sections 3.1 to 3.6 explain the codebase and input requirements in detail.
+The [BaMFA user guide](../user-guide.md) provides a practical workflow for applying BaMFA to a new material system. Section 4 covers system definition, data preparation, model configuration, execution, and diagnostics. Sections 3.1 to 3.6 explain the codebase and input requirements in detail.
 
 For questions about new applications, join [GitHub Discussions](https://github.com/orgs/BaMFAHub/discussions).

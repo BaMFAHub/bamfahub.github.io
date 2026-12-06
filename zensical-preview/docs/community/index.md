@@ -2,9 +2,9 @@
 
 ## Ask questions
 
-[GitHub Discussions](https://github.com/orgs/BaMFAHub/discussions) is open for questions about BaMFA, modelling choices and new applications.
+[GitHub Discussions](https://github.com/orgs/BaMFAHub/discussions) is open for questions about BaMFA, modelling choices, and new applications.
 
-Section 4.3 of the [BaMFA user guide](../user-guide.md) covers common errors, diagnostics and support.
+Section 4.3 of the [BaMFA user guide](../user-guide.md) covers common errors, diagnostics, and support.
 
 ## Report software issues
 

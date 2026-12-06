@@ -8,7 +8,7 @@ The practical reference for running and adapting the codebase. Section 2 covers 
 
 **[First BaMFA model](../start/first-model.md)**
 
-A worked example of prior distributions, observed data, mass balance conditions and posterior predictive checks. The downloadable notebook accompanies the explanation.
+A worked example of prior distributions, observed data, mass balance conditions, and posterior predictive checks. The downloadable notebook accompanies the explanation.
 
 **[Wang et al. (2024)](https://doi.org/10.1111/jiec.13550)**
 
@@ -20,7 +20,7 @@ Examples of specifying individual prior variance or standard deviation parameter
 
 ## Published case studies
 
-Explore the complete repositories for the code, input data instructions and notebooks associated with each study.
+Explore the complete repositories for the code, input data instructions, and notebooks associated with each study.
 
 <div class="resource-grid">
   <article class="resource-panel">

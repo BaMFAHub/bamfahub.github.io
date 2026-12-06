@@ -2,7 +2,7 @@
 
 ## Bayesian material flow analysis
 
-Bayesian material flow analysis (BaMFA) estimates flows and changes in stock using prior distributions, observed data and mass balance conditions. The [methodology of Wang et al. (2024)](https://doi.org/10.1111/jiec.13550) accommodates multiple levels of disaggregation through a framework of child and parent processes.
+Bayesian material flow analysis (BaMFA) estimates flows and changes in stock using prior distributions, observed data, and mass balance conditions. The [methodology of Wang et al. (2024)](https://doi.org/10.1111/jiec.13550) accommodates multiple levels of disaggregation through a framework of child and parent processes.
 
 ## BaMFAHub
 

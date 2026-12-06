@@ -23,4 +23,4 @@ Open Jupyter in the activated environment and select [runaggregatemodel.ipynb](h
 
 [PPPlots.ipynb](https://github.com/BaMFAHub/BaMFA-Construction-Aggregates/blob/main/PPPlots.ipynb) contains the posterior predictive plotting workflow. It reads the supplied `ppplots.csv` file. The main notebook also saves posterior samples as NetCDF files.
 
-For model settings, sampling diagnostics and posterior predictive plots, see Sections 3.3 and 3.5 of the [BaMFA user guide](../user-guide.md).
+For model settings, sampling diagnostics, and posterior predictive plots, see Sections 3.3 and 3.5 of the [BaMFA user guide](../user-guide.md).
