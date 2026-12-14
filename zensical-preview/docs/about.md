@@ -13,6 +13,9 @@ BaMFAHub provides software, documentation, and publications for BaMFA. The platf
 <div class="contributors-wrap">
 <div class="contributors-grid">
   <div class="contributor"><div class="contributor-name">Rupert J. Myers</div><a href="mailto:r.myers@imperial.ac.uk" aria-label="Email Rupert J. Myers">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Kolyan M. Ray</div><a href="mailto:kolyan.ray@imperial.ac.uk" aria-label="Email Kolyan M. Ray">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Pablo Brito-Parada</div><a href="mailto:p.brito-parada@imperial.ac.uk" aria-label="Email Pablo Brito-Parada">Email</a></div>
+  <div class="contributor"><div class="contributor-name">Yves Plancherel</div><a href="mailto:y.plancherel@imperial.ac.uk" aria-label="Email Yves Plancherel">Email</a></div>
   <div class="contributor"><div class="contributor-name">Junyang Wang</div><a href="mailto:junyang.wang21@imperial.ac.uk" aria-label="Email Junyang Wang">Email</a></div>
   <div class="contributor"><div class="contributor-name">Adam R. Mason</div><a href="mailto:a.mason19@imperial.ac.uk" aria-label="Email Adam R. Mason">Email</a></div>
   <div class="contributor"><div class="contributor-name">Alperen Yayla</div><a href="mailto:a.yayla22@imperial.ac.uk" aria-label="Email Alperen Yayla">Email</a></div>
